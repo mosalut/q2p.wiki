@@ -7,15 +7,25 @@
 ## File Directory
 
 ├── 01_project_overview.md
+
 ├── 02_architecture_and_principles.md
+
 ├── 03_modules_and_logic.md
+
 ├── 04_connection_and_communication.md
+
 ├── 05_data_transport_and_fragmentation.md
+
 ├── 06_message_structure_and_protocol.md
+
 ├── 07_error_handling_and_debugging.md
+
 ├── 08_performance_and_optimization.md
+
 ├── 09_testing_and_validation.md
+
 └── 10_faq.md
+
 
 ## Wiki File Summary
 
