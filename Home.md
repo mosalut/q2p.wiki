@@ -1,5 +1,3 @@
-# Welcome to the q2p wiki!
-
 # Wiki File Directory Structure
 
 ---
