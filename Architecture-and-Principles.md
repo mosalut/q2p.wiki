@@ -56,6 +56,9 @@ Events in `Q2P` are divided into different types, and each event can trigger cor
 - **CONNECTREQUEST**
 - **CONNECT**
 - **CONNECTED**
+- **CONNECT_FAILED**
+- **OPTIONS**
+- **OPTIONSFEEDBACK**
 - **TRANSPORT**
 - **TRANSPORT_FAILED**
 
