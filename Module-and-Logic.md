@@ -31,6 +31,8 @@ The `event.go` file defines common event types in the network. These events are 
 - **`CONNECTED`**: After receiving the CONNECTED message, the node will add the other party node to the connected list.
 
 #### Transport Layer
+- **`OPTIONS`**
+- **`OPTIONSFEEDBACK`**: OPTIONS feedback
 - **`TRANSPORT`**: Node starts data transmission.
 - **`TRANSPORT_FAILED`**: Data transmission failed.
   
